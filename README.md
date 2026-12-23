@@ -1,5 +1,8 @@
 # Four sectors of first entries in aligned rotor aggregation
 
+[![CI](https://github.com/nitromannitol/Aligned-Rotor-Sectors/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/nitromannitol/Aligned-Rotor-Sectors/actions/workflows/build.yml)
+[![Comparator audit](https://github.com/nitromannitol/Aligned-Rotor-Sectors/actions/workflows/comparator.yml/badge.svg?branch=main)](https://github.com/nitromannitol/Aligned-Rotor-Sectors/actions/workflows/comparator.yml)
+
 A formalization in Lean 4 with Mathlib. Author: Ahmed Bou-Rabee.
 
 Release particles one after another at the origin of the square lattice `ℤ²`. Every site has a rotor, and all rotors
